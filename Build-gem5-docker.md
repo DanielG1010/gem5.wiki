@@ -1,6 +1,6 @@
 ### Clonar el repositorio de gem5
 
-Clone el repositorio a la par de este, pues se recomienda la siguiente estructura:
+Clone el repositorio a la par de donde vaya a clonar el repo del lab2 luego, pues se recomienda la siguiente estructura:
 
 ```bash
 lab2

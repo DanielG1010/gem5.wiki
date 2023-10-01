@@ -2,7 +2,7 @@
 
 Para realizar esto necesita de un sistema nativo de linux, o utilizar alguna terminal de linux con wsl en windows.
 
-Puede seguir las instrucciones en la siguiente [guía](https://www.gem5.org/documentation/general_docs/building). Se muestran aquí los principales pasos a modo de resumen, sin embargo en la guía se muestra distintos errores y posibles soluciones que podrían ser de ayuda.
+Puede seguir las instrucciones en la siguiente [guía](https://www.gem5.org/documentation/general_docs/building). Se muestran aquí los principales pasos a modo de resumen, sin embargo en la guía se muestran distintos errores y posibles soluciones que podrían ser de ayuda.
 
 Setup on Ubuntu 22.04
 
