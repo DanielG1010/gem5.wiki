@@ -1,6 +1,6 @@
 # Construir gem5 en local
 
-Para realizar esto necesita de un sistema nativo de linux, o utilizar alguna terminal de linux con wsl en windows.
+Para realizar esto necesita de un sistema nativo de linux, o utilizar alguna terminal de linux con wsl en windows. WARNING si intenta utilizar la VM que fué compartida con liteX, va tener un error que no he podido arreglar. 
 
 Puede seguir las instrucciones en la siguiente [guía](https://www.gem5.org/documentation/general_docs/building). Se muestran aquí los principales pasos a modo de resumen, sin embargo en la guía se muestran distintos errores y posibles soluciones que podrían ser de ayuda.
 
