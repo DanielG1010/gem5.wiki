@@ -12,7 +12,7 @@ docker pull gcr.io/gem5-test/ubuntu-22.04_all-dependencies:v22-1
 
 ### Crear una nueva imagen para el laboratorio
 
-En este paso vamos a generar una nueva imagen de docker, que tendrá todo lo necesario para el laboratorio, esto se hará usando el `Dockerfile`, puede descargarlo en el tD [aquí](https://tecdigital.tec.ac.cr/dotlrn/classes/E/EL4314/S-2-2023.CA.EL4314.1/file-storage/view/docker%2FDockerfile). Y ejecute el comando en la misma carpeta donde este el dockerfile, asegurese de que el Dockerfile descargado se llame exactamente `Dockerfile`.
+En este paso vamos a generar una nueva imagen de docker, que tendrá todo lo necesario para el laboratorio, esto se hará usando el `Dockerfile`, puede descargarlo en el tD [aquí](https://tecdigital.tec.ac.cr/dotlrn/classes/E/EL4314/S-2-2023.CA.EL4314.1/file-storage/view/Dockerfile). Y ejecute el comando en la misma carpeta donde este el dockerfile, asegurese de que el Dockerfile descargado se llame exactamente `Dockerfile`.
 
 ```
 docker build -t arqui_gem5 .
