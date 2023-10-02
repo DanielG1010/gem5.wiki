@@ -18,10 +18,10 @@ En este paso vamos a generar una nueva imagen de docker, que tendrá todo lo nec
 docker build -t arqui_gem5 .
 ```
 
-Cree un nuevo contenedor a partir de la imagen creada y monte el directorio de `lab2/`, para este caso se está definiendo el nombre del contenedo como `arqui_gem5`. Reemplace la ruta `/home/daniel/arqui/lab2/Laboratorio2_2Sem23` según la ruta en su sistema.  
+Cree un nuevo contenedor a partir de la imagen creada y monte el directorio en donde **este o vaya a estar** el repo del laboratorio, ejemplo `lab2/`, para este caso se está definiendo el nombre del contenedo como `arqui_gem5`. Reemplace la ruta `/home/daniel/arqui/lab2/` según la ruta en su sistema.  
 
 ```bash
-docker run --name arqui_gem5 -it --volume /home/daniel/arqui/lab2/Laboratorio2_2Sem23:/root/Laboratorio2_2Sem23 arqui_gem5 
+docker run --name arqui_gem5 -it --volume /home/daniel/arqui/lab2:/root/lab2 arqui_gem5 
 ``` 
 
 Para salir del contenedor puede usar `exit`.
