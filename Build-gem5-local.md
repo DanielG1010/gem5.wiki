@@ -27,12 +27,12 @@ Clonar el repo de gem5:
 git clone https://github.com/DanielG1010/gem5.git
 ```
 
-Building with SCons (1h~2h):
+Building with SCons (1h~3h):
 
 El siguiente comando se ejecuta en `gem5/` construye el simulador con SCons, se recomienda cerrar todas las aplicaciones en su computadora, se debe indicar la cantidad de threads como, selecciones una cantidad a corde a su computadora, ejemplo para 8 cores `j8`:
 
 ```bash
-scons build/X86/gem5.opt -8
+scons build/X86/gem5.opt -j8
 ```
 
 Para comprobar que todo funciono, puede probar realizar una simulación sencilla de un hello world en un sistema X86 con dos niveles de cache:
