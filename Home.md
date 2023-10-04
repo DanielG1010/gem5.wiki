@@ -10,4 +10,6 @@ Construir el simulador con un contenedor de docker, si tiene docker funcionando 
 
 Para aquellos que utilicen una distribución de linux de forma nativa o terminal de wsl en windows.
 
+- VM with gem5
 
+Maquina virtual con Ubuntu 22.04 LTS con el simulador de gem5 ya construido. Descarga (11GB) e import.
