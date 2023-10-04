@@ -1,10 +1,12 @@
 # Descargar y utilizar VM con gem5
 
 Maquina virtual con ubuntu 22.04 LTS, cuenta con gem5 en `/home/arqui/lab2/gem5`.
+
 Contraseña: arqui
+
 Link de descarga, archivo `.ova` [aquí](https://estudianteccr-my.sharepoint.com/:f:/g/personal/dani1010_estudiantec_cr/EhE-mqHViORDupSVa66alUQBUwv3y-WRS8yb7C3tKulPLw?e=lbpTMA)
 
-Se require de (virtual box)[https://www.virtualbox.org].
+Se require de [virtual box](https://www.virtualbox.org).
 
 Una vez tenga virtual box y la VM descargada, puede realizar el import.
 
